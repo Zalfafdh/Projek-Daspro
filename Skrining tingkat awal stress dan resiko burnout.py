@@ -9,9 +9,9 @@ tanggal = input("Tanggal kamu menjalankan program(dd/mm/yy): ")
 file = open("History.txt", "a") 
 
 while True:
-  print("\n==========")
+  print("\n==========\n")
   print("   MENU")
-  print("==========\n")
+  print("\n==========\n")
   print("1. Stress Screening")
   print("2. Burnout Screening")
   print("3. Keluar")
@@ -49,12 +49,12 @@ while True:
     file.write(f"\nNama : {nama}\nUmur : {umur}\nTanggal : {tanggal}\n") 
     file.write(f"\nSkor : {total}")
 
-    if total >= 16:
+    if total >= 22:
       print("Tekanan sering dirasakan")
       print("Saran : cobalah beristirahat dan berbicara dengan orang yang kamu percaya")
       file.write("Hasil : Tekanan sering dirasakan")
 
-    elif total >= 11:
+    elif total >= 14:
       print("Tekanan cukup sering dirasakan")
       print("Saran : Kenali sumber tekanan dan coba atur aktivitas")
       file.write("Hasil : Tekanan cukup sering dirasakan")
@@ -106,7 +106,10 @@ while True:
 
     total = sum(skala)
     print("\n==HASIL TES BURNOUT SCREENING==")
+    file.write("\n==HASIL TES STRESS SCREENING==\n")
     print(f"\nskor Kamu: {total} dari 20")
+    file.write(f"\nNama : {nama}\nUmur : {umur}\nTanggal : {tanggal}\n")
+
     if total >= 22:
       print("Kelelahan sering dirasakan")
       print("Saran : Prioritaskan waktu istirahat, kurang aktivitas yang bisa ditunda")
