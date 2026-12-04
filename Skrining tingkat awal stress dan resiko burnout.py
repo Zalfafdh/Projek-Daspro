@@ -44,7 +44,7 @@ while True:
     total = sum(skala)
 
     print("\n==HASIL TES STRESS SCREENING==")
-    file.write("==HASIL TES STRESS SCREENING==\n")
+    file.write("\n==HASIL TES STRESS SCREENING==\n")
     print(f"\nskor Kamu: {total} dari 20")
     file.write(f"\nNama : {nama}\nUmur : {umur}\nTanggal : {tanggal}\n") 
     file.write(f"\nSkor : {total}")
@@ -52,18 +52,22 @@ while True:
     if total >= 16:
       print("Tekanan sering dirasakan")
       print("Saran : cobalah beristirahat dan berbicara dengan orang yang kamu percaya")
+      file.write("Hasil : Tekanan sering dirasakan")
 
     elif total >= 11:
       print("Tekanan cukup sering dirasakan")
       print("Saran : Kenali sumber tekanan dan coba atur aktivitas")
+      file.write("Hasil : Tekanan cukup sering dirasakan")
 
     elif total >= 6:
       print("Beberapa tekanan muncul")
       print("Saran : Pertahankan keseimbangan Aktivitas")
+      file.write("Hasil : Beberapa tekanan muncul")
 
     else:
       print("Tekanan sedikit")
       print("Saran : Pertahankan kebiasaan yang positif")
+      file.write(" Hasil : Tekanan sedikit")
 
     print("\nCatatan : Hasil ini bukan diagnosis Medis, melainkan sebagai refleksi sementara")
 
@@ -103,11 +107,11 @@ while True:
     total = sum(skala)
     print("\n==HASIL TES BURNOUT SCREENING==")
     print(f"\nskor Kamu: {total} dari 20")
-    if total >= 16:
+    if total >= 22:
       print("Kelelahan sering dirasakan")
       print("Saran : Prioritaskan waktu istirahat, kurang aktivitas yang bisa ditunda")
 
-    elif total >= 11:
+    elif total >= 14:
       print("Tanda Kelelahan cukup sering dirasakan")
       print("Saran : Atur kembali aktivitas, Bagi tugas menjadi bagian yang lebih kecil")
 
