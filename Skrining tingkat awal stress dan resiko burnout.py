@@ -45,9 +45,9 @@ while True:
 
     print("\n==HASIL TES STRESS SCREENING==")
     file.write("\n==HASIL TES STRESS SCREENING==\n")
-    print(f"\nskor Kamu: {total} dari 20")
+    print(f"\nskor Kamu: {total} dari 30")
     file.write(f"\nNama : {nama}\nUmur : {umur}\nTanggal : {tanggal}\n") 
-    file.write(f"\nSkor : {total}")
+    file.write(f"\nSkor : {total}\n")
 
     if total >= 22:
       print("Tekanan sering dirasakan")
@@ -107,9 +107,9 @@ while True:
     total = sum(skala)
     print("\n==HASIL TES BURNOUT SCREENING==")
     file.write("\n==HASIL TES BURNOUT SCREENING==\n")
-    print(f"\nskor Kamu: {total} dari 20")
+    print(f"\nskor Kamu: {total} dari 30")
     file.write(f"\nNama : {nama}\nUmur : {umur}\nTanggal : {tanggal}\n")
-    file.write(f"\nSkor : {total}")
+    file.write(f"\nSkor : {total}\n")
 
     if total >= 22:
       print("Kelelahan sering dirasakan")
@@ -147,3 +147,6 @@ while True:
 
   else:
     print("Pilihan tidak Valid! Silahkan Ulang")
+
+file.write("\n==============================================\n\n") 
+file.close()
